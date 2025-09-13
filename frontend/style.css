@@ -1,0 +1,35 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background: #f0f8ff;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.mood-buttons button {
+  padding: 10px;
+  margin: 15px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #e0f7fa;
+  transition: 0.3s;
+}
+
+.mood-buttons img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 8px;
+}
+
+.mood-buttons button:hover {
+  background: #b2ebf2;
+}
+
+.player, audio {
+  margin-top: 30px;
+}

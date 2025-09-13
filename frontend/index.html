@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎧 Music Mood Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎧 Music Mood Player</h1>
+
+  <div class="mood-buttons">
+    <button onclick="playMood('happy')">
+      <img src="happy.png.jpg" alt="Happy"><br>😊 Happy
+    </button>
+    <button onclick="playMood('sad')">
+      <img src="sad.png.jpg" alt="Sad"><br>😢 Sad
+    </button>
+    <button onclick="playMood('chill')">
+      <img src="chill.png.jpg" alt="Chill"><br>😌 Chill
+    </button>
+    <button onclick="playMood('study')">
+      <img src="study.png.jpg" alt="Study"><br>📚 Study
+    </button>
+  </div>
+
+  <!-- Embedded YouTube -->
+  <div id="playlist" class="player"></div>
+
+  <!-- OR: Local MP3 support -->
+  <audio id="audioPlayer" controls></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
